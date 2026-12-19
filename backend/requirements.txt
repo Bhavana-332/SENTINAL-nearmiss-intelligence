@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+hindsight-client
+python-dotenv
+pydantic
+sqlalchemy
