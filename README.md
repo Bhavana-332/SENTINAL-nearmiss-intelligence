@@ -1,6 +1,7 @@
 # SENTINEL — Near-Miss Intelligence Agent
 
 SENTINEL is a hackathon prototype that combines a structured incident/action database with Hindsight Cloud persistent memory. It helps safety teams retrieve historical context, compare reported near-misses, and track corrective-action evidence.
+Live link - https://frontend-kappa-beryl-22.vercel.app/
 
 ## Current capabilities
 - FastAPI backend and SQLite persistence.
